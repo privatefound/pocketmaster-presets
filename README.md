@@ -79,7 +79,8 @@ Please name files as `ArtistName.prst` (no spaces) and add a row to the table ab
 
 ## ⚠️ Disclaimer
 
-These presets are fan-made approximations of artists' tones. This project is not affiliated with Sonicake or with any of the artists mentioned. All names and trademarks belong to their respective owners.
+These presets are fan-made approximations of artists' tones. This project is not affiliated with Sonicake or with any of the artists mentioned. All names and trademarks belong to their respective owners. 
+All the presets needs manual fixes most of the times so do not expect to find a perfect preset.
 
 ## 📄 License
 
